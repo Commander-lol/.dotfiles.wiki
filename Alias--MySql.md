@@ -1,1 +1,0 @@
-Shortcuts for interacting with the `mysql` client utility
