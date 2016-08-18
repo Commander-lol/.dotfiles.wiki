@@ -1,3 +1,4 @@
+* [Home](https://github.com/Commander-lol/.dotfiles/wiki)
 * **Alias**
   * [Node](https://github.com/Commander-lol/.dotfiles/wiki/Alias---Node)
   * [MySql](https://github.com/Commander-lol/.dotfiles/wiki/Alias---MySql)
