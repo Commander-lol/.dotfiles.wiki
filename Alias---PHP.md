@@ -1,0 +1,1 @@
+Shortcuts for interacting with `php` on the command line
